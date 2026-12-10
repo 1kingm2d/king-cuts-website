@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>King Cuts — Long Videos In. Viral Shorts Out.</title>
+  <meta name="description" content="King Cuts turns one long video into 10+ ready-to-post vertical clips with dynamic word-by-word captions. 48-hour turnaround. No contracts." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="King Cuts — Long videos in. Viral shorts out." />
+  <meta property="og:description" content="10 vertical clips for $60. 20 clips for $100. Dynamic captions, 48-hour delivery, zero contracts." />
+  <meta property="og:image" content="./assets/kingcuts-banner.png" />
+  <link rel="icon" type="image/png" href="./assets/kingcuts-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <script>
+    window.KC = {
+      brandName: "King Cuts",
+      email: "kingcutsmedia@gmail.com",
+      xUrl: "https://x.com/king_cutsmedia",
+      instagramUrl: "https://www.instagram.com/king_cutsmedia/",
+      xHandle: "@king_cutsmedia",
+      instagramHandle: "@king_cutsmedia"
+    };
+  </script>
+</head>
+
+<body>
+  <!-- ============================ PRELOADER ============================ -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="pre-inner">
+      <img src="./assets/kingcuts-logo.png" alt="" class="pre-logo" />
+      <div class="pre-word" aria-hidden="true"><span>K</span><span>I</span><span>N</span><span>G</span><span class="pre-space"></span><span>C</span><span>U</span><span>T</span><span>S</span></div>
+      <div class="pre-track"><span class="pre-bar" id="preBar"></span></div>
+      <div class="pre-count mono" id="preCount">00%</div>
+    </div>
+  </div>
+
+  <!-- cursor / progress / grain -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span id="cursorLabel"></span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ============================== NAV ============================== -->
+  <header id="siteHeader" class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="#top" class="brand" data-cursor>
+        <img src="./assets/kingcuts-logo.png" alt="King Cuts logo" class="brand-logo" />
+        <span class="brand-text">KING<em>CUTS</em></span>
+      </a>
+
+      <div class="nav-links" id="desktopNav">
+        <a href="#work" class="nav-link" data-cursor>Work</a>
+        <a href="#editbay" class="nav-link" data-cursor>The Edit Bay</a>
+        <a href="#process" class="nav-link" data-cursor>Process</a>
+        <a href="#pricing" class="nav-link" data-cursor>Pricing</a>
+        <a href="#faq" class="nav-link" data-cursor>FAQ</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="#contact" class="btn-gold btn-nav magnetic" data-cursor><span>Get 2 Free Clips</span></a>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu" data-cursor>
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+      <a href="#work" class="mobile-nav-link">Work</a>
+      <a href="#editbay" class="mobile-nav-link">The Edit Bay</a>
+      <a href="#process" class="mobile-nav-link">Process</a>
+      <a href="#pricing" class="mobile-nav-link">Pricing</a>
+      <a href="#faq" class="mobile-nav-link">FAQ</a>
+      <a href="#contact" class="btn-gold mobile-cta">Get 2 Free Clips</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================ HERO ============================ -->
+    <section id="hero" class="hero">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-aurora" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="badge-pill reveal">
+          <span class="badge-dot"></span>
+          <span>48-Hour Turnaround&ensp;·&ensp;Built for Creators, Founders &amp; Podcasters</span>
+        </div>
+
+        <h1 class="hero-title" id="heroTitle" data-split aria-label="Long videos in. Viral shorts out.">
+          <span class="ht-line">LONG VIDEOS IN.</span>
+          <span class="ht-line ht-gold" data-shine>VIRAL SHORTS OUT.</span>
+        </h1>
+
+        <p class="hero-sub reveal" style="--d:.15s">
+          We extract your highest-retention moments, reframe for mobile, and add dynamic
+          word-by-word captions — so you dominate Reels, Shorts, and X without touching an editor.
+        </p>
+
+        <div class="hero-cta reveal" style="--d:.3s">
+          <a href="#contact" class="btn-gold btn-lg magnetic" data-cursor><span>Claim 2 Free Sample Clips</span></a>
+          <a href="#work" class="btn-glass btn-lg magnetic" data-cursor>
+            <svg viewBox="0 0 20 20" fill="none" class="ic" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.6"/><path d="m8.5 7 5 3-5 3V7Z" fill="currentColor"/></svg>
+            <span>View Sample Edits</span>
+          </a>
+        </div>
+
+        <div class="proof-strip reveal" style="--d:.45s">
+          <span class="proof-item">1080p 60fps delivery</span>
+          <span class="proof-dot">✦</span>
+          <span class="proof-item">Dynamic word-by-word captions</span>
+          <span class="proof-dot">✦</span>
+          <span class="proof-item">Zero long-term contracts</span>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Long videos in</span><i>✦</i><span>Viral shorts out</span><i>✦</i><span>48h turnaround</span><i>✦</i><span>9:16 mobile-first</span><i>✦</i><span>Hormozi-style captions</span><i>✦</i><span>No contracts</span><i>✦</i>
+          <span>Long videos in</span><i>✦</i><span>Viral shorts out</span><i>✦</i><span>48h turnaround</span><i>✦</i><span>9:16 mobile-first</span><i>✦</i><span>Hormozi-style captions</span><i>✦</i><span>No contracts</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ STATS ============================ -->
+    <section class="stats">
+      <div class="wrap stats-grid">
+        <div class="stat reveal"><span class="stat-num mono" data-count="500" data-suffix="+">0</span><span class="stat-label">Clips delivered</span></div>
+        <div class="stat reveal" style="--d:.1s"><span class="stat-num mono" data-count="40" data-suffix="M+">0</span><span class="stat-label">Views generated</span></div>
+        <div class="stat reveal" style="--d:.2s"><span class="stat-num mono" data-count="48" data-suffix="h">0</span><span class="stat-label">Average turnaround</span></div>
+        <div class="stat reveal" style="--d:.3s"><span class="stat-num mono" data-count="100" data-suffix="%">0</span><span class="stat-label">Vertical · 9:16 · 1080p60</span></div>
+      </div>
+    </section>
+
+    <!-- ============================ WORK ============================ -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow mono">// SELECTED WORK</span>
+          <h2 class="section-title" data-split>CLIPS THAT STOP THE SCROLL.</h2>
+          <p class="section-copy">Every card below is a live edit preview — hover to play. This is the pacing, caption style and reframing we bring to every batch.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="clip reveal" data-tilt>
+            <div class="clip-screen">
+              <canvas class="clip-canvas" data-scene="1" width="450" height="800"></canvas>
+              <div class="clip-scan"></div>
+              <span class="clip-rec mono"><i></i>REC</span>
+              <span class="clip-tag mono">CLIP 01 · HOOK</span>
+              <span class="clip-play"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6.5 18 12l-9 5.5v-11Z" fill="currentColor"/></svg></span>
+              <span class="clip-time mono">0:28</span>
+            </div>
+            <div class="clip-meta">
+              <div><h3 class="clip-title">The Pattern Interrupt</h3><p class="clip-sub">Podcast · 9:16 · dynamic captions</p></div>
+              <span class="clip-arrow">↗</span>
+            </div>
+          </article>
+
+          <article class="clip reveal" style="--d:.08s" data-tilt>
+            <div class="clip-screen">
+              <canvas class="clip-canvas" data-scene="2" width="450" height="800"></canvas>
+              <div class="clip-scan"></div>
+              <span class="clip-rec mono"><i></i>REC</span>
+              <span class="clip-tag mono">CLIP 02 · STORY</span>
+              <span class="clip-play"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6.5 18 12l-9 5.5v-11Z" fill="currentColor"/></svg></span>
+              <span class="clip-time mono">0:34</span>
+            </div>
+            <div class="clip-meta">
+              <div><h3 class="clip-title">The Retention Hook</h3><p class="clip-sub">Interview · 9:16 · speaker-tracking</p></div>
+              <span class="clip-arrow">↗</span>
+            </div>
+          </article>
+
+          <article class="clip reveal" style="--d:.16s" data-tilt>
+            <div class="clip-screen">
+              <canvas class="clip-canvas" data-scene="3" width="450" height="800"></canvas>
+              <div class="clip-scan"></div>
+              <span class="clip-rec mono"><i></i>REC</span>
+              <span class="clip-tag mono">CLIP 03 · PAYOFF</span>
+              <span class="clip-play"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6.5 18 12l-9 5.5v-11Z" fill="currentColor"/></svg></span>
+              <span class="clip-time mono">0:41</span>
+            </div>
+            <div class="clip-meta">
+              <div><h3 class="clip-title">The Shareable Payoff</h3><p class="clip-sub">YouTube · 9:16 · hook headline</p></div>
+              <span class="clip-arrow">↗</span>
+            </div>
+          </article>
+
+          <article class="clip reveal" data-tilt>
+            <div class="clip-screen">
+              <canvas class="clip-canvas" data-scene="4" width="450" height="800"></canvas>
+              <div class="clip-scan"></div>
+              <span class="clip-rec mono"><i></i>REC</span>
+              <span class="clip-tag mono">CLIP 04 · LIST</span>
+              <span class="clip-play"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6.5 18 12l-9 5.5v-11Z" fill="currentColor"/></svg></span>
+              <span class="clip-time mono">0:22</span>
+            </div>
+            <div class="clip-meta">
+              <div><h3 class="clip-title">The Rapid List</h3><p class="clip-sub">Talking head · 9:16 · stacked captions</p></div>
+              <span class="clip-arrow">↗</span>
+            </div>
+          </article>
+
+          <article class="clip reveal" style="--d:.08s" data-tilt>
+            <div class="clip-screen">
+              <canvas class="clip-canvas" data-scene="5" width="450" height="800"></canvas>
+              <div class="clip-scan"></div>
+              <span class="clip-rec mono"><i></i>REC</span>
+              <span class="clip-tag mono">CLIP 05 · REACTION</span>
+              <span class="clip-play"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6.5 18 12l-9 5.5v-11Z" fill="currentColor"/></svg></span>
+              <span class="clip-time mono">0:37</span>
+            </div>
+            <div class="clip-meta">
+              <div><h3 class="clip-title">The Reaction Beat</h3><p class="clip-sub">Stream VOD · 9:16 · zoom punches</p></div>
+              <span class="clip-arrow">↗</span>
+            </div>
+          </article>
+
+          <article class="clip reveal" style="--d:.16s" data-tilt>
+            <div class="clip-screen">
+              <canvas class="clip-canvas" data-scene="6" width="450" height="800"></canvas>
+              <div class="clip-scan"></div>
+              <span class="clip-rec mono"><i></i>REC</span>
+              <span class="clip-tag mono">CLIP 06 · CTA</span>
+              <span class="clip-play"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6.5 18 12l-9 5.5v-11Z" fill="currentColor"/></svg></span>
+              <span class="clip-time mono">0:19</span>
+            </div>
+            <div class="clip-meta">
+              <div><h3 class="clip-title">The Follow CTA</h3><p class="clip-sub">X / Reels · 9:16 · end-card loop</p></div>
+              <span class="clip-arrow">↗</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== EDIT BAY ========================== -->
+    <section id="editbay" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow mono">// THE EDIT BAY</span>
+          <h2 class="section-title" data-split>WHERE THE CUT HAPPENS.</h2>
+          <p class="section-copy">A live look at our timeline. Move your cursor across it — the playhead follows you, just like the attention curve we cut against.</p>
+        </div>
+
+        <div class="nle reveal" id="nle" data-cursor>
+          <div class="nle-top">
+            <div class="nle-transport" aria-hidden="true">
+              <span class="nle-btn">⏮</span><span class="nle-btn nle-btn-play">▶</span><span class="nle-btn">⏭</span>
+            </div>
+            <div class="nle-timecode mono" id="nleTimecode">00:00:00:00</div>
+            <div class="nle-project mono">KC_PROJECT_FINAL_v3.prproj</div>
+          </div>
+
+          <div class="nle-body" id="nleBody">
+            <div class="nle-ruler" aria-hidden="true">
+              <span>00:00</span><span>00:05</span><span>00:10</span><span>00:15</span><span>00:20</span><span>00:25</span><span>00:30</span>
+            </div>
+
+            <div class="nle-track" aria-hidden="true">
+              <span class="nle-track-label mono">V2 — CAPTIONS</span>
+              <div class="nle-clips">
+                <span class="nle-clip nle-cap" style="--w:14%;--l:4%">HOOK.ASS</span>
+                <span class="nle-clip nle-cap" style="--w:22%;--l:20%">CAPTIONS_02.ASS</span>
+                <span class="nle-clip nle-cap" style="--w:18%;--l:44%">CAPTIONS_03.ASS</span>
+                <span class="nle-clip nle-cap" style="--w:26%;--l:64%">CTA_END.ASS</span>
+              </div>
+            </div>
+
+            <div class="nle-track" aria-hidden="true">
+              <span class="nle-track-label mono">V1 — MAIN</span>
+              <div class="nle-clips">
+                <span class="nle-clip nle-vid" style="--w:30%;--l:4%">PODCAST_EP42.MP4</span>
+                <span class="nle-clip nle-vid" style="--w:24%;--l:36%">BROLL_GOLD.MP4</span>
+                <span class="nle-clip nle-vid" style="--w:32%;--l:62%">PAYOFF_CUT.MP4</span>
+              </div>
+            </div>
+
+            <div class="nle-track nle-track-audio" aria-hidden="true">
+              <span class="nle-track-label mono">A1 — WAVEFORM</span>
+              <canvas id="waveCanvas" class="nle-wave" height="64"></canvas>
+            </div>
+
+            <div class="nle-playhead" id="nlePlayhead" aria-hidden="true"><span class="nle-playhead-cap mono">▼</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== PROCESS =========================== -->
+    <section id="process" class="section">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow mono">// HOW IT WORKS</span>
+          <h2 class="section-title" data-split>A 3-STEP SYSTEM. ZERO EDITOR HEADACHES.</h2>
+          <p class="section-copy">From raw upload to upload-ready clips in under 48 hours. You only show up for the part you're good at.</p>
+        </div>
+
+        <div class="steps">
+          <div class="steps-line" aria-hidden="true"></div>
+          <article class="step reveal">
+            <span class="step-num mono">01</span>
+            <span class="step-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1.5 1.5M14 10a4 4 0 0 0-5.66 0l-3 3A4 4 0 0 0 11 18.66l1.5-1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <h3 class="step-title">Drop Your Link</h3>
+            <p class="step-copy">Send us your YouTube video, podcast, or raw Drive footage. That's the entire brief.</p>
+            <div class="step-foot mono">YOUTUBE · PODCAST · DRIVE</div>
+          </article>
+          <article class="step reveal" style="--d:.12s">
+            <span class="step-num mono">02</span>
+            <span class="step-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg></span>
+            <h3 class="step-title">AI + Precision Edit</h3>
+            <p class="step-copy">We isolate peak retention hooks, track active speakers in 9:16, and craft captions that hold attention.</p>
+            <div class="step-foot mono">HOOKS · CAPTIONS · REFRAMING</div>
+          </article>
+          <article class="step reveal" style="--d:.24s">
+            <span class="step-num mono">03</span>
+            <span class="step-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3 class="step-title">Post &amp; Grow</h3>
+            <p class="step-copy">A clean Drive folder within 48 hours with ready-to-post MP4s and written hooks.</p>
+            <div class="step-foot mono">MP4S · HOOKS · DRIVE FOLDER</div>
+          </article>
+        </div>
+
+        <div class="no-stress reveal">
+          <span>No long calls</span><span>No software to learn</span><span>No long-term contracts</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== PRICING =========================== -->
+    <section id="pricing" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow mono">// TRANSPARENT PRICING</span>
+          <h2 class="section-title" data-split>SIMPLE PRICING. NO CONTRACTS.</h2>
+          <p class="section-copy">One-time payment per batch. Scale up, scale down, or skip a month — it's entirely up to you.</p>
+        </div>
+
+        <div class="plans">
+          <article class="plan reveal" data-tilt>
+            <div class="plan-glow" aria-hidden="true"></div>
+            <div class="plan-head"><span class="plan-name">Starter Pack</span><span class="plan-tagline">For your first batch of shorts.</span></div>
+            <div class="plan-price"><span class="cur">$</span>60<span class="per">/ one-time</span></div>
+            <p class="plan-note mono">PER BATCH · 10 CLIPS</p>
+            <a href="#contact" class="btn-outline plan-btn magnetic" data-cursor data-plan="Starter Pack - $60"><span>Start This Package</span></a>
+            <ul class="plan-list">
+              <li>10 vertical clips (9:16)</li>
+              <li>Dynamic word-by-word captions</li>
+              <li>Hook headlines</li>
+              <li>Social media post copy</li>
+              <li>48-hour delivery</li>
+              <li>1 revision round</li>
+            </ul>
+          </article>
+
+          <article class="plan plan-featured reveal" style="--d:.1s" data-tilt>
+            <div class="plan-glow" aria-hidden="true"></div>
+            <span class="popular-badge mono">✦ MOST POPULAR</span>
+            <div class="plan-head"><span class="plan-name">Growth Pack</span><span class="plan-tagline">For creators posting every day.</span></div>
+            <div class="plan-price"><span class="cur">$</span>100<span class="per">/ one-time</span></div>
+            <p class="plan-note mono">PER BATCH · 20 CLIPS</p>
+            <a href="#contact" class="btn-gold plan-btn magnetic" data-cursor data-plan="Growth Pack - $100"><span>Start This Package</span></a>
+            <ul class="plan-list">
+              <li>20 vertical clips (9:16)</li>
+              <li>Custom cover thumbnails</li>
+              <li>Priority 48-hour delivery</li>
+              <li>Social copy + hashtags</li>
+              <li>Dynamic word-by-word captions</li>
+              <li>Hook headlines</li>
+              <li>2 revision rounds</li>
+            </ul>
+          </article>
+
+          <article class="plan plan-custom reveal" style="--d:.2s" data-tilt>
+            <div class="plan-glow" aria-hidden="true"></div>
+            <div class="plan-head"><span class="plan-name">Custom</span><span class="plan-tagline">Volume, retainers, special formats.</span></div>
+            <div class="plan-price plan-price-custom">YOU<br/>TELL US</div>
+            <p class="plan-note mono">SCOPED TO YOUR CHANNEL</p>
+            <a href="#contact" class="btn-outline plan-btn magnetic" data-cursor data-plan="Custom Plan"><span>Request a Custom Plan</span></a>
+            <ul class="plan-list plan-list-muted">
+              <li>Custom clip volume</li>
+              <li>Long-form + short-form bundles</li>
+              <li>Ongoing monthly retainers</li>
+              <li>Whatever your channel needs</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="plan-foot reveal">
+          <span>Every plan includes 1080p 60fps MP4s</span>
+          <span>Pay only when you need clips</span>
+          <span>Free 2-clip sample to start</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TESTIMONIALS ========================= -->
+    <section class="section quotes-section">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow mono">// WHAT CREATORS SAY</span>
+          <h2 class="section-title" data-split>EDITS THAT EARN THEIR KEEP.</h2>
+        </div>
+      </div>
+      <div class="quotes-marquee" aria-hidden="false">
+        <div class="quotes-track" id="quotesTrack">
+          <figure class="quote"><blockquote>“They turned a 2-hour podcast into a month of shorts. The first clip did more than my whole last upload.”</blockquote><figcaption>Podcast Clipping Client</figcaption></figure>
+          <figure class="quote"><blockquote>“The captions alone changed everything. Retention on Reels doubled the week we switched to King Cuts.”</blockquote><figcaption>Fitness Creator</figcaption></figure>
+          <figure class="quote"><blockquote>“Sent a link at night, woke up to a Drive folder of finished clips. This is how it should work.”</blockquote><figcaption>Twitch Streamer</figcaption></figure>
+          <figure class="quote"><blockquote>“20 clips, every one with a real hook. My editor quit on me — King Cuts picked up like nothing happened.”</blockquote><figcaption>YouTube Educator</figcaption></figure>
+          <figure class="quote"><blockquote>“No calls, no contracts, no drama. Just clips that actually get posted and actually perform.”</blockquote><figcaption>Business Coach</figcaption></figure>
+        </div>
+      </div>
+      <p class="quotes-note mono">// PLACEHOLDER QUOTES — SWAP IN YOUR REAL ONES IN INDEX.HTML</p>
+    </section>
+
+    <!-- ============================= FAQ ============================= -->
+    <section id="faq" class="section section-alt">
+      <div class="wrap wrap-narrow">
+        <div class="section-head center reveal">
+          <span class="eyebrow mono">// FAQ</span>
+          <h2 class="section-title" data-split>BEFORE YOU ASK.</h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq-item reveal">
+            <summary class="faq-q" data-cursor><span>How does the 2 free sample work?</span><span class="faq-plus">+</span></summary>
+            <div class="faq-a"><p>Send any video link with the form below. Within 48 hours you get two finished clips — captions, reframing, everything. No card, no commitment. If you like them, we talk batches.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--d:.06s">
+            <summary class="faq-q" data-cursor><span>What do you need from me?</span><span class="faq-plus">+</span></summary>
+            <div class="faq-a"><p>One link. A YouTube video, podcast episode, or raw footage on Google Drive. We find the hooks ourselves — you don't write a brief or join a call.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--d:.12s">
+            <summary class="faq-q" data-cursor><span>What platforms are the clips for?</span><span class="faq-plus">+</span></summary>
+            <div class="faq-a"><p>Reels, Shorts, TikTok and X. Every clip is delivered 9:16 vertical, 1080p at 60fps, MP4 — ready to post as-is.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--d:.18s">
+            <summary class="faq-q" data-cursor><span>How fast is delivery, really?</span><span class="faq-plus">+</span></summary>
+            <div class="faq-a"><p>48 hours from your link, standard. Growth Pack batches jump the queue with priority delivery. Rush batches are possible on request.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--d:.24s">
+            <summary class="faq-q" data-cursor><span>Contracts or subscriptions?</span><span class="faq-plus">+</span></summary>
+            <div class="faq-a"><p>None. One-time payment per batch. Come back when you have more footage — or don't. Most clients do.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--d:.3s">
+            <summary class="faq-q" data-cursor><span>What if I want changes?</span><span class="faq-plus">+</span></summary>
+            <div class="faq-a"><p>Starter includes one revision round, Growth includes two. Tell us the timestamp and the fix — we turn it around fast.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== CONTACT =========================== -->
+    <section id="contact" class="section contact">
+      <div class="hero-aurora hero-aurora-contact" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow mono">// LET'S WORK TOGETHER</span>
+          <h2 class="section-title" data-split>READY TO SCALE YOUR SHORT-FORM?</h2>
+          <p class="section-copy">Claim your 2 free sample clips or send a quick brief. We reply within one business day.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="channels reveal">
+            <h3 class="col-label mono">// DIRECT CHANNELS</h3>
+
+            <div class="channel" data-tilt>
+              <span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div class="channel-body">
+                <span class="channel-label mono">EMAIL</span>
+                <span class="channel-value">kingcutsmedia@gmail.com</span>
+              </div>
+              <div class="channel-actions">
+                <a class="channel-btn primary" id="emailButton" data-cursor href="mailto:kingcutsmedia@gmail.com?subject=King%20Cuts%20-%202%20Free%20Sample%20Clips">Email Us</a>
+                <button class="channel-btn" type="button" id="copyEmail" data-cursor>Copy</button>
+              </div>
+            </div>
+
+            <div class="channel" data-tilt>
+              <span class="channel-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3.2l-7 8L22 21h-6.4l-5-6.6L4.8 21H1.6l7.5-8.6L2 3h6.6l4.5 6L17.5 3Zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5Z"/></svg></span>
+              <div class="channel-body">
+                <span class="channel-label mono">X (TWITTER)</span>
+                <span class="channel-value">@king_cutsmedia</span>
+              </div>
+              <div class="channel-actions">
+                <a class="channel-btn primary" id="xButton" data-cursor href="https://x.com/king_cutsmedia" target="_blank" rel="noopener noreferrer">DM on X</a>
+              </div>
+            </div>
+
+            <div class="channel" data-tilt>
+              <span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></span>
+              <div class="channel-body">
+                <span class="channel-label mono">INSTAGRAM</span>
+                <span class="channel-value">@king_cutsmedia</span>
+              </div>
+              <div class="channel-actions">
+                <a class="channel-btn primary" id="instagramButton" data-cursor href="https://www.instagram.com/king_cutsmedia/" target="_blank" rel="noopener noreferrer">DM on Instagram</a>
+              </div>
+            </div>
+
+            <div class="fastest">
+              <span>⚡</span>
+              <p><strong>Fastest route:</strong> send your video link with the form and we'll send back 2 free clips within 48 hours.</p>
+            </div>
+          </div>
+
+          <div class="brief reveal" style="--d:.1s">
+            <div class="brief-head">
+              <h3>Quick Project Brief</h3>
+              <p>No forms to sign. Just the essentials.</p>
+            </div>
+
+            <form id="briefForm" novalidate>
+              <div class="brief-row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="contactHandle">Email or @Handle</label>
+                  <input id="contactHandle" name="contact" type="text" placeholder="you@example.com or @you" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="link">YouTube / Podcast Link to Clip</label>
+                <input id="link" name="link" type="url" placeholder="https://youtube.com/watch?v=..." required />
+              </div>
+
+              <div class="field">
+                <label for="package">Package Selection</label>
+                <div class="select-wrap">
+                  <select id="package" name="package" required>
+                    <option value="Free 2-Clip Sample">Free 2-Clip Sample</option>
+                    <option value="Starter Pack - $60">Starter Pack - $60</option>
+                    <option value="Growth Pack - $100">Growth Pack - $100</option>
+                    <option value="Custom Plan">Custom Plan</option>
+                  </select>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="notes">Anything else? <em>(optional)</em></label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Niche, deadline, or links to more episodes..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-gold btn-lg brief-submit magnetic" data-cursor><span>Send Project Brief</span></button>
+              <p class="brief-note">Opens your email app with the brief pre-filled. No account needed.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="footer-big" aria-hidden="true">KING<span>CUTS</span></div>
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <a href="#top" class="brand" data-cursor>
+          <img src="./assets/kingcuts-logo.png" alt="King Cuts logo" class="brand-logo" />
+          <span class="brand-text">KING<em>CUTS</em></span>
+        </a>
+        <p class="footer-tag">Long videos in. Viral shorts out.</p>
+      </div>
+      <div class="footer-social">
+        <a class="social-icon" data-cursor href="mailto:kingcutsmedia@gmail.com" aria-label="Email King Cuts" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="social-icon" data-cursor href="https://x.com/king_cutsmedia" target="_blank" rel="noopener noreferrer" aria-label="X: @king_cutsmedia" title="X / Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3.2l-7 8L22 21h-6.4l-5-6.6L4.8 21H1.6l7.5-8.6L2 3h6.6l4.5 6L17.5 3Zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5Z"/></svg>
+        </a>
+        <a class="social-icon" data-cursor href="https://www.instagram.com/king_cutsmedia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @king_cutsmedia" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <span>© 2026 King Cuts Media. All rights reserved.</span>
+      <button type="button" id="backTop" class="back-top mono" data-cursor>BACK TO TOP ↑</button>
+    </div>
+  </footer>
+
+  <!-- toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"><span id="toastMessage">Copied!</span></div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
